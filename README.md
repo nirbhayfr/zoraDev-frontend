@@ -6,7 +6,7 @@ React frontend for the ZoraDev Task Manager selection task.
 
 ## Live Link
 
-**Frontend:** []
+**Frontend:** [https://zora-dev-frontend.vercel.app]
 
 ---
 
@@ -15,8 +15,8 @@ React frontend for the ZoraDev Task Manager selection task.
 ### 1. Clone the repository
 
 ```bash
-git clone -
-cd -
+git clone - https://github.com/nirbhayfr/zoraDev-frontend.git
+cd - zoraDev-frontend
 ```
 
 ### 2. Install dependencies
